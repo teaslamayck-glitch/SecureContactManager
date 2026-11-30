@@ -1,0 +1,14 @@
+# Local database credentials - never commit your real values
+config/database.local.php
+
+# Editor / IDE files
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
